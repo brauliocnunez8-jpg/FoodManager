@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Desplegable con Logo</title>
+    <link rel="stylesheet" href="css/style.css"> </head>
+<body>
+       <body background="img/gr.jpg"></body>
+
+    <header class="navbar">
+      <div class="logo">
+                <p>Locos X<span>La Comida</span></p>
+            </div>
+ 
+        <nav class="menu-nav">
+            <ul class="menu-list">
+                
+                <li class="dropdown">
+                    <a href="#">Servicios </a>
+                    <ul class="dropdown-content">
+                        <li><a href="Index.html">Inicio</a></li>
+                        <li><a href="#">Menu</a></li>
+                         <li><a href="login.html">Inicie Secion</a></li>
+                    </ul>
+                </li>
+                
+            </ul>
+        </nav>
+        <div class="carrito">
+            <a href="carrito.html" title="Ver carrito">
+                <ion-icon name="cart-outline" size="large"></ion-icon>
+            </a>
+        </div>
+    </header>
+   <aside class="presentacion">
+    <div class="informacion">
+        <h1>Ordena tu comida favorita</h1>
+        <div>
+            <p>Hola, nuestra deliciosa comida está esperando por ti,</p>
+            <p>siempre estamos cerca para ti con comida fresca</p>
+        </div>
+        <div class="informacion--boton">
+            <button type="button">Horarios</button>
+             
+        </div>
+    </div>
+   
+    <div class="presentacion--imagen">
+        <img src="img/xlc.png" alt="Imagen presentacion">
+       
+        
+    </div>
+</aside>
+      
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú en Tarjetas con Carrito Funcional</title>
+    <style>
+        /* Estilos CSS */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 40px;
+        }
+
+        /* Contenedor Flex para las tarjetas */
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Estilo de la Tarjeta Individual */
+        .menu-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 300px;
+            text-align: left;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-card h2 {
+            color: #d9534f;
+            margin-top: 0;
+            font-size: 1.5em;
+        }
+
+        .menu-card p.description {
+            color: #555;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            flex-grow: 1; /* Para que todos los botones queden alineados abajo */
+        }
+
+        .menu-card p.price {
+            font-size: 1.4em;
+            color: #4CAF50;
+            font-weight: bold;
+            text-align: right;
+            border-top: 1px dashed #eee;
+            padding-top: 10px;
+            margin-bottom: 15px;
+        }
+        
+        /* ESTILO DEL BOTÓN */
+        .add-to-cart-btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #0056b3;
+        }
+
+        /* Estilo para el área del carrito */
+        #cart-area {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        #cart-items {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+        #cart-items li {
+            padding: 5px 0;
+            border-bottom: 1px dotted #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🍔 NUESTRO MENÚ DE HAMBURGUESAS 🍟</h1>
+
+    <div class="menu-container">
+        
+        <div class="menu-card">
+            <h2>CLÁSICA 🍔</h2>
+            <p class="description">Carne de res, lechuga, tomate, cebolla y nuestra salsa especial de la casa.</p>
+            <p class="price">$ 50</p>
+            <button class="add-to-cart-btn" 
+                    data-name="Clásica" 
+                    data-price="50">
+                Añadir al Carrito
+            </button>
+        </div>
+
+        <div class="menu-card">
+            <h2>ESPECIAL ✨</h2>
+            <p class="description">Doble carne, queso cheddar, tocino crujiente y aderezo ranch.</p>
+            <p class="price">$ 60</p>
+            <button class="add-to-cart-btn" 
+                    data-name="Especial" 
+                    data-price="60">
+                Añadir al Carrito
+            </button>
+        </div>
+
+        <div class="menu-card">
+            <h2>HAWAIANA 🍍</h2>
+            <p class="description">Carne de res, queso suizo, jamón y piña asada al punto.</p>
+            <p class="price">$ 60</p>
+            <button class="add-to-cart-btn" 
+                    data-name="Hawaiana" 
+                    data-price="60">
+                Añadir al Carrito
+            </button>
+        </div>
+        
+        <div class="menu-card">
+            <h2>ARRACHERA 🔥</h2>
+            <p class="description">Tiras de arrachera marinada, guacamole casero y queso Oaxaca fundido.</p>
+            <p class="price">$ 70</p>
+            <button class="add-to-cart-btn" 
+                    data-name="Arrachera" 
+                    data-price="70">
+                Añadir al Carrito
+            </button>
+        </div>
+        
+        <div class="menu-card">
+            <h2>VEN AMI 👑</h2>
+            <p class="description">La más grande de la casa. Triple carne, aros de cebolla, queso pepper jack y chipotle.</p>
+            <p class="price">$ 80</p>
+            <button class="add-to-cart-btn" 
+                    data-name="Ven Ami" 
+                    data-price="80">
+                Añadir al Carrito
+            </button>
+        </div>
+
+    </div>
+    
+    <hr>
+
+    <div id="cart-area">
+        <h2>🛒 Carrito de Compras</h2>
+        <ul id="cart-items">
+            <li>Aún no hay productos.</li>
+        </ul>
+        <p><strong>Total: $<span id="cart-total">0</span></strong></p>
+    </div>
+
+    <script>
+        let cart = [];
+        let total = 0;
+
+        const buttons = document.querySelectorAll('.add-to-cart-btn');
+        const cartItemsList = document.getElementById('cart-items');
+        const cartTotalSpan = document.getElementById('cart-total');
+
+        /**
+         * Función para actualizar visualmente el carrito y el total.
+         */
+        function updateCartDisplay() {
+            cartItemsList.innerHTML = ''; // Limpiar la lista actual
+            total = 0;
+
+            if (cart.length === 0) {
+                cartItemsList.innerHTML = '<li>Aún no hay productos.</li>';
+                cartTotalSpan.textContent = '0.00';
+                return;
+            }
+
+            // Recorrer el carrito para mostrar ítems y calcular el total
+            cart.forEach(item => {
+                const li = document.createElement('li');
+                li.textContent = `${item.name} ($${item.price.toFixed(2)})`;
+                cartItemsList.appendChild(li);
+                total += item.price;
+            });
+
+            // Actualizar el total en la interfaz
+            cartTotalSpan.textContent = total.toFixed(2);
+        }
+
+        /**
+         * Asignar el evento 'click' a cada botón "Añadir al Carrito".
+         */
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Obtener los datos del producto usando los atributos 'data-' del botón
+                const productName = button.getAttribute('data-name');
+                const productPrice = parseFloat(button.getAttribute('data-price'));
+
+                const product = {
+                    name: productName,
+                    price: productPrice
+                };
+
+                // Añadir el producto al array del carrito
+                cart.push(product);
+
+                // Actualizar la vista del carrito
+                updateCartDisplay();
+                
+                // (Opcional) Pequeña alerta o feedback visual
+                console.log(`"${productName}" añadido.`);
+            });
+        });
+
+        // Inicializar la visualización del carrito al cargar la página
+        updateCartDisplay();
+    </script>
+
+</body>
+</html>
+
+
+       <script src="/script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+
+</body>
+</html>
